@@ -1,4 +1,5 @@
 <!-- LOVABLE:BEGIN -->
+
 > [!IMPORTANT]
 > This project is connected to [Lovable](https://lovable.dev). Avoid rewriting
 > published git history — force pushing, or rebasing/amending/squashing commits
@@ -27,4 +28,12 @@ use the editor.
   `LOVABLE_API_KEY`. When Lovable does not provide one, users can bring their
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
+
 <!-- LOVABLE:END -->
+
+## Wedding invitation architecture
+
+- Keep the complete invitation on the `/` route and transition between its opening scene and content with React state; this is one guest journey, not separate pages.
+- Keep original haveli artwork and the optional soundtrack as Lovable asset pointers under `src/assets`; the opening scene selects portrait or landscape artwork by viewport.
+- Keep reception time calculations in `src/lib/wedding.ts` with the explicit `+05:30` offset so guests worldwide see the same Belagavi event time.
+- RSVP submissions use the generated browser client with insert-only guest access to `wedding_rsvps`; never add public response reads, and keep matching limits in `src/lib/rsvp-schema.ts` and database policies.

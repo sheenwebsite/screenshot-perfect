@@ -38,6 +38,7 @@
     "cmdk": "^1.1.1",
     "date-fns": "^4.1.0",
     "embla-carousel-react": "^8.6.0",
+    "framer-motion": "^15.0.3",
     "input-otp": "^1.4.2",
     "lucide-react": "^0.575.0",
     "react": "^19.2.0",
@@ -84,7 +85,7 @@
   "overrides": {
     "cross-spawn": "7.1.2",
     "rolldown": "1.2.1",
-    "shell-quote": "\u003e=1.11.0"
+    "shell-quote": ">=1.11.0"
   },
   "private": true,
   "scripts": {
